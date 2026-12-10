@@ -67,7 +67,7 @@
     "@ezez/utils": "^4.9.0",
     "bufferutil": "^4.1.0",
     "eventemitter3": "^5.0.4",
-    "ws": "^8.21.3"
+    "ws": "^8.23.0"
   },
   "pnpm": {
     "onlyBuiltDependencies": [
